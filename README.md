@@ -3,12 +3,11 @@
 Système de vision par ordinateur qui vérifie si une personne porte ses **équipements de protection individuelle (EPI)** : casque, gilet, lunettes, gants et chaussures de sécurité. Pour chaque image, le système localise les zones du corps, décide si l'équipement est **porté**, **manquant** ou **non visible**, puis rend un verdict de conformité.
 
 ## Exemples
-
+ 
 | Conforme | Casque tenu à la main, non porté | Lunettes portées, casque manquant |
 |---|---|---|
-| Conforme | Casque tenu à la main, non porté | Lunettes portées, casque manquant |
-| ![Conforme](images/exemple_conforme.jpg) | ![Casque en main](images/exemple_casque_en_main.jpg) | ![exempe](images/exemple.jpg) |
-
+| ![Conforme](images/exemple_conforme.jpg) | ![Casque en main](images/exemple_casque_en_main.jpg) | ![Lunettes](images/exemple_lunettes.jpg) |
+ 
 Le deuxième exemple montre l'intérêt de l'approche par zones du corps : le casque est bien présent dans l'image, mais il n'est pas sur la tête, donc le système le déclare **manquant**.
 
 ## Approche
