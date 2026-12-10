@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+dataset/
+crops_zones/
+extra_neg/
+models/
+results/
+tests_images/
