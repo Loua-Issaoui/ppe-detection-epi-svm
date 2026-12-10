@@ -6,7 +6,8 @@ Système de vision par ordinateur qui vérifie si une personne porte ses **équi
 
 | Conforme | Casque tenu à la main, non porté | Lunettes portées, casque manquant |
 |---|---|---|
-| ![Conforme](images/exemple_conforme.jpg) | ![Casque en main](images/exemple_casque_en_main.jpg) | ![Lunettes](images/exemple_lunettes.jpg) |
+| Conforme | Casque tenu à la main, non porté | Lunettes portées, casque manquant |
+| ![Conforme](images/exemple_conforme.jpg) | ![Casque en main](images/exemple_casque_en_main.jpg) | ![exempe](images/exemple.jpg) |
 
 Le deuxième exemple montre l'intérêt de l'approche par zones du corps : le casque est bien présent dans l'image, mais il n'est pas sur la tête, donc le système le déclare **manquant**.
 
